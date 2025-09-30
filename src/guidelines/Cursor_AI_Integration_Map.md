@@ -1,0 +1,1 @@
+# УДАЛЕН - Используйте /CURSOR_AI_PROJECT_MAP.md

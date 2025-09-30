@@ -1,0 +1,1 @@
+# УДАЛЕН - Все инструкции перенесены в /Guidelines.md и /CURSOR_AI_PROJECT_MAP.md
